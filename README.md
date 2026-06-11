@@ -122,20 +122,6 @@ ORDER BY revenue_rank;
 Comment end
 -->
 
-
-## 🤝 Let's Connect
-
-I'm always open to discussing **database architecture**, **query performance**, **data modeling**, or collaborating on open-source data tooling.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanchhep-shrestha-b7052237b/)
-[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@email.com)
-
-</div>
-
----
-
 <div align="center">
 
 *"The database doesn't lie. The query just hasn't told the whole truth yet."*
