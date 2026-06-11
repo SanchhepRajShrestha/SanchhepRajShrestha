@@ -8,9 +8,8 @@ SELECT * FROM developers WHERE passion = 'Databases' AND skills IN ('SQL', 'Pyth
 # Hi, I'm Sanchhep Raj Shrestha 👋
 ### Database Enthusiast  · SQL Craftsman · Python Developer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanchhep-shrestha-b7052237b/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:you@email.com)
-[![GitHub followers](https://img.shields.io/github/followers/yourusername?style=flat&label=Followers&color=6e40c9)](https://github.com/yourusername)
 
 </div>
 
